@@ -1,4 +1,5 @@
 streamlit
 numpy
-statsmodels
+pandas
+scikit-learn
 xlsxwriter
